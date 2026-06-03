@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043996376281",
+    "project_id": "autenticapp-31107",
+    "storage_bucket": "autenticapp-31107.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043996376281:android:fed5afbba2d89a83f612c8",
+        "android_client_info": {
+          "package_name": "com.manuel.autenticapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH77lthvpIEnYXnyMf-D287dfXNZ8zdlw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
